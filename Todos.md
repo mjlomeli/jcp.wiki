@@ -1,4 +1,4 @@
-This page lists my tasks. Each tasks when finished will be checked with a date when it was finished. This page is primarily for the developer and anyone tuning in my progress.
+This page lists my tasks. Each tasks when finished will be checked with a date when it was finished. This page is primarily for the developer and anyone tuning into my progress.
 
 
 ### Initial Setup
@@ -50,7 +50,7 @@ end
 ....
 ```
 
-- [ ] Test
+- [ ] ### Test
 
 
 ### Frontend Goals
