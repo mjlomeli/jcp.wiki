@@ -8,6 +8,9 @@ Welcome to JCP!
 # Purpose
 This is a recreation of the website Etsy entirely out of Javascript with React. Its primary purpose is as a proof of concept.
 
+# Index
+## h
+
 # Dedicated
 I'm dedicating this work to my mentors who've given their knowledge and time to help make this happen. If you have time, please review their Linkedin or GitHub:
 
