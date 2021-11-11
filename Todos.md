@@ -11,9 +11,9 @@ This page lists my tasks. Each tasks when finished will be checked with a date w
 
 - [ ] Synchronize the Scripts, Styles, Themes folder with React and the webpack config file.
 
-- [ ] Create a rails application: rails new TeaTime -G --database=postgresql --skip-turbolinks
+- [ ] Create a rails application: ```rails new TeaTime -G --database=postgresql --skip-turbolinks```
 
-- [ ] Ensure the gems included are 'pry-rails', 'binding_of_caller', 'better_errors', 'annotate'
+- [ ] Ensure the gems included are 'pry-rails', 'binding_of_caller', 'better_errors', 'annotate'.
 
 - [ ] Move the package.json and webpackconfig file to the rails app.
 
@@ -50,7 +50,7 @@ end
 ....
 ```
 
-- [ ] ### Test
+- [ ] Test
 
 
 ### Frontend Goals
