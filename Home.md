@@ -29,7 +29,7 @@ I'm dedicating this work to my mentors who've given their knowledge and time to 
          <sub><b>Diego Chavez</b></sub></a>
       </td>
       <td id="jack" align="center">
-         <a href="https://github.com/mwmadsen67">
+         <a href="https://www.linkedin.com/in/jack-egbert">
          <img src="https://secure.gravatar.com/avatar/40f4a9d5284a0425bf1c0e0c0b3c4ab4?secure=true&size=300" width="100px;" alt=""/><br />
          <sub><b>Jack Egbert</b></sub></a>
       </td>
