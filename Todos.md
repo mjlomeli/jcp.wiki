@@ -21,7 +21,7 @@ This page lists my tasks. Each tasks when finished will be checked with a date w
 
 - [ ] create a static_pages_controller.rb to render the root view.
 
-- [ ] The root.html.erb will only have one html tag: <div id="root">React Broken</div>
+- [ ] The root.html.erb will only have one html tag: ```html <div id="root">React Broken</div>```
 
 - [ ] Delete the index.html from the react app.
 - [ ] when the bundle is created, make the output on webpack config to: app > assets > javascripts > bundle.js
