@@ -1,9 +1,7 @@
-# Frontend
+# Components
 
-## Components
+# Scripts
 
-## Scripts
+# Themes
 
-## Themes
-
-## Styles
+# Styles
