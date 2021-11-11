@@ -9,7 +9,25 @@ Welcome to JCP!
 This is a recreation of the website Etsy entirely out of Javascript with React. Its primary purpose is as a proof of concept.
 
 # Index
-## h
+## [Frontend]()
+### [Components]()
+A walkthrough of the React components.
+### [Scripts]()
+Walkthrough with details of utilities, packages, and dependencies in JavaScript.
+### [Themes]()
+Listed details of icons, images, or animated themes.
+### [Styles]()
+Listed details of CSS used.
+
+## [Server]()
+### [Routes]()
+
+### [Models]()
+### [Controllers]()
+
+## Setup
+### [Getting Started]()
+### [Examples]()
 
 # Dedicated
 I'm dedicating this work to my mentors who've given their knowledge and time to help make this happen. If you have time, please review their Linkedin or GitHub:
