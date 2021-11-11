@@ -8,4 +8,4 @@ Anything written between now and November 19th 2021 will be just a template exam
 
 # Story?
 
-# Progress
+# [Progress](https://github.com/mjlomeli/jcp/wiki/Todos)
