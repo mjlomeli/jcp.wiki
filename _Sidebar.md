@@ -1,7 +1,2 @@
-sidebar 1
-
-another
-
-another
-
-another
+Setup
+Examples
