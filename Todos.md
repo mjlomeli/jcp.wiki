@@ -26,7 +26,7 @@ This page lists my tasks. Each tasks when finished will be checked with a date w
 - [ ] Delete the index.html from the react app.
 - [ ] when the bundle is created, make the output on webpack config to: app > assets > javascripts > bundle.js
 - [ ] Webpack.config:
-```json
+```javascript
 output: {
 	path: path.resolve(__dirname, 'app', 'assets', 'javascripts'),
 	filename: './bundle.js'
