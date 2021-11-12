@@ -1,6 +1,7 @@
 # Wireframe
 <img src="./images/wireframe.png" alt="wireframe">
 <br />
+
 # Components
 Will be updated toward the end of the project.
 # Scripts
