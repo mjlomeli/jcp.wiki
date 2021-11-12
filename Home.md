@@ -10,46 +10,46 @@ Welcome to JCP! In this Wiki you can find anything from the development timeline
 This is a recreation of the website Etsy entirely out of Javascript with React. Its primary purpose is as a proof of concept.
 
 # MVP List (Minimum Viable Product)
-## 1. Hosting on Heroku
-## 2. Allow new accounts, logins, and guest/demo
+### Hosting on Heroku
+### Allow new accounts, logins, and guest/demo
 - Users can sign up, sign in, log out.
 - Users can use a demo login to try the site.
 - Users can't use certain features without logging in (checkout, comment, rate).
-## 3. Products
+### Products
 - Logged-in users can add to the cart.
 - Users can view the shopping cart.
 - Logged-in users can edit their existing cart.
-## 4. Comments/Rating
+### Comments/Rating
 - Logged in users can rate a product.
 - The rating is displayed for each product.
-## 5. Home page and Profile
+### Home page and Profile
 - The homepage displays a multitude of products.
 - Users have a profile of account.
-## 6. Nav Bar
+### Nav Bar
 - Users can search for other products by category.
-## 7. Production README
+### Production README
 
 
 # Index
-## [Frontend]()
-### [Components]()
+### [Frontend]()
+#### [Components]()
 A walkthrough of the React components.
-### [Scripts]()
+#### [Scripts]()
 Walkthrough with details of utilities, packages, and dependencies in JavaScript.
-### [Themes]()
+#### [Themes]()
 Listed details of icons, images, or animated themes.
-### [Styles]()
+#### [Styles]()
 Listed details of CSS used.
 
-## [Server]()
-### [Routes]()
+### [Server]()
+#### [Routes]()
 
-### [Models]()
-### [Controllers]()
+#### [Models]()
+#### [Controllers]()
 
-## Setup
-### [Getting Started]()
-### [Examples]()
+### Setup
+#### [Getting Started]()
+#### [Examples]()
 
 # Dedicated
 I'm dedicating this work to my mentors who've given their knowledge and time to help make this happen. If you have time, please review their Linkedin or GitHub:
