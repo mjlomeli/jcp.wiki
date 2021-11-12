@@ -36,20 +36,20 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 
 # Index
 ### [Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)
-&nbsp;&nbsp;&nbsp;&nbsp;**[Components](https://github.com/mjlomeli/jcp/wiki/Frontend#components)** - A walkthrough of the React components.
-&nbsp;&nbsp;&nbsp;&nbsp;**[Scripts](https://github.com/mjlomeli/jcp/wiki/Frontend#scripts)** - Walkthrough with details of utilities, packages, and dependencies in JavaScript.
-&nbsp;&nbsp;&nbsp;&nbsp;**[Themes](https://github.com/mjlomeli/jcp/wiki/Frontend#themes)** - Listed details of icons, images, or animated themes.
-&nbsp;&nbsp;&nbsp;&nbsp;**[Styles](https://github.com/mjlomeli/jcp/wiki/Frontend#styles)** - Listed details of CSS used.
+&nbsp;&nbsp;&nbsp;&nbsp;**[Components](https://github.com/mjlomeli/jcp/wiki/Frontend#components)** - A walkthrough of the React components.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Scripts](https://github.com/mjlomeli/jcp/wiki/Frontend#scripts)** - Walkthrough with details of utilities, packages, and dependencies in JavaScript. <br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Themes](https://github.com/mjlomeli/jcp/wiki/Frontend#themes)** - Listed details of icons, images, or animated themes.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Styles](https://github.com/mjlomeli/jcp/wiki/Frontend#styles)** - Listed details of CSS used.<br />
 
 ### [Server](https://github.com/mjlomeli/jcp/wiki/Server)
-&nbsp;&nbsp;&nbsp;&nbsp;**[Schema](https://github.com/mjlomeli/jcp/wiki/Server#schema)** - Details about the structure of the database.
-&nbsp;&nbsp;&nbsp;&nbsp;**[Routes](https://github.com/mjlomeli/jcp/wiki/Server#routes)** - List of available paths in the server.
-&nbsp;&nbsp;&nbsp;&nbsp;**[Models](https://github.com/mjlomeli/jcp/wiki/Server#models)** - Information about the schema's relationship.
-&nbsp;&nbsp;&nbsp;&nbsp;**[Controllers](https://github.com/mjlomeli/jcp/wiki/Server#controllers)** - Information about each path and how it handles form data.
+&nbsp;&nbsp;&nbsp;&nbsp;**[Schema](https://github.com/mjlomeli/jcp/wiki/Server#schema)** - Details about the structure of the database.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Routes](https://github.com/mjlomeli/jcp/wiki/Server#routes)** - List of available paths in the server.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Models](https://github.com/mjlomeli/jcp/wiki/Server#models)** - Information about the schema's relationship.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Controllers](https://github.com/mjlomeli/jcp/wiki/Server#controllers)** - Information about each path and how it handles form data.<br />
 
 ### [Setup](https://github.com/mjlomeli/jcp/wiki/Setup)
-&nbsp;&nbsp;&nbsp;&nbsp;**[Getting Started](https://github.com/mjlomeli/jcp/wiki/Setup#getting-started) - Information about how to use this application.
-&nbsp;&nbsp;&nbsp;&nbsp;**[Examples](https://github.com/mjlomeli/jcp/wiki/Setup#examples) - Walkthrough about how to replicate this yourself.
+&nbsp;&nbsp;&nbsp;&nbsp;**[Getting Started](https://github.com/mjlomeli/jcp/wiki/Setup#getting-started) - Information about how to use this application.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Examples](https://github.com/mjlomeli/jcp/wiki/Setup#examples) - Walkthrough about how to replicate this yourself.<br />
 
 # Dedicated
 I'm dedicating this work to my mentors who've given their knowledge and time to help make this happen. If you have time, please review their Linkedin or GitHub:
