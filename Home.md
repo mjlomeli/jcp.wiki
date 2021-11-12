@@ -12,11 +12,11 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 
 # Index
 ### [MVP](https://github.com/mjlomeli/jcp/wiki/MVP)
-&nbsp;&nbsp;&nbsp;&nbsp;**[Heroku](https://github.com/mjlomeli/jcp/wiki#hosting-on-heroku)** - The server in which the site is hosted.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Accounts](https://github.com/mjlomeli/jcp/wiki#allow-new-accounts-logins-and-guestdemo)** - Allow new accounts, logins, and guest/demo. <br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Products](https://github.com/mjlomeli/jcp/wiki#products)** - Listed details of product functionality.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Navbar](https://github.com/mjlomeli/jcp/wiki/Frontend#styles)** - Listed details of the Navbar functionality.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Readme](https://github.com/mjlomeli/jcp/wiki#production-readme)** - Listed details of the Readme.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Heroku](https://github.com/mjlomeli/jcp/wiki/MVP#hosting-on-heroku)** - The server in which the site is hosted.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Accounts](https://github.com/mjlomeli/jcp/wiki/MVP#allow-new-accounts-logins-and-guestdemo)** - Allow new accounts, logins, and guest/demo. <br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Products](https://github.com/mjlomeli/jcp/wiki/MVP#products)** - Listed details of product functionality.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Navbar](https://github.com/mjlomeli/jcp/wiki/MVP#nav-bar)** - Listed details of the Navbar functionality.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Readme](https://github.com/mjlomeli/jcp/wiki/MVP#production-readme)** - Listed details of the Readme.<br />
 
 
 ### [Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)
