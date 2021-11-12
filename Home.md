@@ -25,8 +25,8 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 ## 5. Home page and Profile
 - The homepage displays a multitude of products.
 - Users have a profile of account.
-## 6. Product Search
-- Users can search for other users through text to see that user's profile
+## 6. Nav Bar
+- Users can search for other products by category.
 ## 7. Production README
 
 
