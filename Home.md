@@ -39,7 +39,7 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 
 # Progress
 [![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aopen)
-[![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Issues%20Completed&style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aclosed)
+[![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Completed&style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aclosed)
 
 
 # Dedicated
