@@ -66,3 +66,4 @@ I'm dedicating this work to my mentors who've given their knowledge and time to 
 
 
 # [Progress](https://github.com/mjlomeli/jcp/issues)
+![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)
