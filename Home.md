@@ -36,6 +36,12 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 &nbsp;&nbsp;&nbsp;&nbsp;**[Getting Started](https://github.com/mjlomeli/jcp/wiki/Setup#getting-started)** - Information about how to use this application.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Examples](https://github.com/mjlomeli/jcp/wiki/Setup#examples)** - Walkthrough about how to replicate this yourself.<br />
 
+
+# [Progress](https://github.com/mjlomeli/jcp/issues)
+![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)
+![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Issues%20Completed&style=for-the-badge)
+
+
 # Dedicated
 I'm dedicating this work to my mentors who've given their knowledge and time to help make this happen. If you have time, please review their Linkedin or GitHub:
 
@@ -63,9 +69,3 @@ I'm dedicating this work to my mentors who've given their knowledge and time to 
       </td>
    </tr>
 </table>
-
-
-# [Progress](https://github.com/mjlomeli/jcp/issues)
-![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)
-![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Issues%20Completed&style=for-the-badge)
-
