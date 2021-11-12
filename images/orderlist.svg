@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="Layer_1" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="249.098px"
+	 height="123.688px" viewBox="0 0 249.098 123.688" enable-background="new 0 0 249.098 123.688" xml:space="preserve">
+<v:documentProperties  v:viewMarkup="false" v:langID="1033">
+	<v:userDefs>
+		<v:ud  v:val="VT0(1):26" v:prompt="" v:nameU="msvNoAutoConnect"></v:ud>
+	</v:userDefs>
+</v:documentProperties>
+<g>
+	<v:userDefs>
+		<v:ud  v:val="VT0(0):26" v:nameU="msvThemeOrder"></v:ud>
+	</v:userDefs>
+	<title>orderlist</title>
+	<v:pageProperties  v:shadowOffsetY="-9" v:shadowOffsetX="9" v:drawingUnits="0" v:pageScale="1" v:drawingScale="1">
+		</v:pageProperties>
+	<g id="group1-1" transform="translate(18.25,-18.25)">
+		<v:userDefs>
+			<v:ud  v:val="VT4(List)" v:prompt="" v:nameU="msvStructureType"></v:ud>
+			<v:ud  v:val="VT0(2):26" v:prompt="" v:nameU="msvSDContainerResize"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="msvSDListAlignment"></v:ud>
+			<v:ud  v:val="VT0(2):26" v:prompt="" v:nameU="msvSDListDirection"></v:ud>
+			<v:ud  v:val="VT0(254):26" v:prompt="" v:nameU="msvSDListItemMaster1"></v:ud>
+			<v:ud  v:val="VT0(254):26" v:prompt="" v:nameU="msvSDListItemMaster2"></v:ud>
+			<v:ud  v:val="VT0(254):26" v:prompt="" v:nameU="msvSDListItemMaster3"></v:ud>
+			<v:ud  v:val="VT0(254):26" v:prompt="" v:nameU="msvSDListItemMaster4"></v:ud>
+			<v:ud  v:val="VT4(Database;DbEntity)" v:prompt="" v:nameU="msvShapeCategories"></v:ud>
+			<v:ud  v:val="VT4(DbListItem)" v:prompt="" v:nameU="msvSDListRequiredCategories"></v:ud>
+			<v:ud  v:val="VT0(0):24" v:prompt="" v:nameU="msvSDContainerMargin"></v:ud>
+			<v:ud  v:val="VT0(0):24" v:prompt="" v:nameU="msvSDListSpacing"></v:ud>
+			<v:ud  v:val="VT0(1):5" v:prompt="" v:nameU="ShowType"></v:ud>
+			<v:ud  v:val="VT0(39.497):26" v:prompt="" v:nameU="WidthMin"></v:ud>
+			<v:ud  v:val="VT0(0.70866141732283):24" v:prompt="" v:nameU="TypeWidth"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="TypeWidthMin"></v:ud>
+			<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="Test"></v:ud>
+			<v:ud  v:val="VT4(Entity Name)" v:prompt="" v:nameU="EntityName"></v:ud>
+			<v:ud  v:val="VT4(Entity Name)" v:prompt="" v:nameU="EntityNameSpace"></v:ud>
+			<v:ud  v:val="VT0(15):26" v:prompt="" v:nameU="visVersion"></v:ud>
+			<v:ud  v:val="VT4(OrderList)" v:prompt="" v:nameU="EntityName"></v:ud>
+			<v:ud  v:val="VT4(OrderList)" v:prompt="" v:nameU="EntityNameSpace"></v:ud>
+		</v:userDefs>
+		<title>Entity With Attributes</title>
+		<g id="shape2-2" transform="translate(0,-87.1884)">
+			<title>Sheet.2</title>
+			<v:userDefs>
+				<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="EmblOffset"></v:ud>
+			</v:userDefs>
+			
+				<path fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" d="
+				M0,123.69h212.6H0z"/>
+		</g>
+		<g id="shape3-4">
+			<title>Sheet.3</title>
+			
+				<rect y="36.5" fill="#F2F2F2" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" width="212.598" height="87.188"/>
+		</g>
+		<g id="shape4-6" transform="translate(285.263,67.6811) rotate(90)">
+			<title>Sheet.4</title>
+			<v:userDefs>
+				<v:ud  v:val="VT0(0):24" v:prompt="" v:nameU="ContainerMargin"></v:ud>
+				<v:ud  v:val="VT0(2.244094488189):24" v:prompt="" v:nameU="ControlsX"></v:ud>
+			</v:userDefs>
+			
+				<path fill="none" stroke="#5592C9" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" stroke-dasharray="0.5,1" d="
+				M0,123.69h56.01"/>
+		</g>
+		<g id="shape5-9" transform="translate(0,-56.0073)">
+			<title>Sheet.5</title>
+			<desc>OrderList</desc>
+			<v:userDefs>
+				<v:ud  v:val="VT4(Heading)" v:prompt="" v:nameU="msvStructureType"></v:ud>
+				<v:ud  v:val="VT4(Bottom)" v:prompt="" v:nameU="msvSDContainerHeadingEdge"></v:ud>
+				<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="EmblOffset"></v:ud>
+			</v:userDefs>
+			<v:textBlock  v:tabSpace="42.5197" v:margins="rect(4,4,4,4)"></v:textBlock>
+			<v:textRect  width="212.6" height="31.1811" cy="108.098" cx="106.299"></v:textRect>
+			
+				<rect y="92.508" fill="#5B9BD5" stroke="#FFFFFF" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" width="212.598" height="31.181"/>
+			
+				<text transform="matrix(1 0 0 1 83.75 111.7)" fill="#FFFFFF" enable-background="new    " font-family="'Calibri'" font-size="12.0001">OrderList<v:paragraph  v:horizAlign="1"></v:paragraph><v:tabList></v:tabList></text>
+		</g>
+		<g id="shape1-12">
+		</g>
+	</g>
+	<g id="group6-13" transform="translate(18.25,-46.2536)">
+		<v:userDefs>
+			<v:ud  v:val="VT4(Database;DbAttribute;DbListItem)" v:prompt="" v:nameU="msvShapeCategories"></v:ud>
+			<v:ud  v:val="VT4(attribute name)" v:prompt="" v:nameU="AttributeName"></v:ud>
+			<v:ud  v:val="VT0(1):5" v:prompt="" v:nameU="PrimaryKey"></v:ud>
+			<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="ForeignKey"></v:ud>
+			<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="Required"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="ContainerMargin"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="WidthMin"></v:ud>
+			<v:ud  v:val="VT0(1.875):0" v:prompt="" v:nameU="UserWidth"></v:ud>
+			<v:ud  v:val="VT5(#000000)" v:prompt="" v:nameU="DarkerColor"></v:ud>
+			<v:ud  v:val="VT5(#000000)" v:prompt="" v:nameU="DarkColor"></v:ud>
+			<v:ud  v:val="VT5(1)" v:prompt="" v:nameU="BackFillColor"></v:ud>
+			<v:ud  v:val="VT5(#000000)" v:prompt="" v:nameU="BackLineColor"></v:ud>
+			<v:ud  v:val="VT0(-1):26" v:prompt="" v:nameU="ItemIndex"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="EmblOffset"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="Spacer"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="ShowType"></v:ud>
+			<v:ud  v:val="VT0(1.40625):0" v:prompt="" v:nameU="ListDivLoc"></v:ud>
+			<v:ud  v:val="VT4(order_id)" v:prompt="" v:nameU="AttributeName"></v:ud>
+			<v:ud  v:val="VT0(0):24" v:prompt="" v:nameU="ContainerMargin"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="WidthMin"></v:ud>
+			<v:ud  v:val="VT5(#5b9bd5)" v:prompt="" v:nameU="DarkerColor"></v:ud>
+			<v:ud  v:val="VT5(#5b9bd5)" v:prompt="" v:nameU="DarkColor"></v:ud>
+			<v:ud  v:val="VT5(#5b9bd5)" v:prompt="" v:nameU="BackFillColor"></v:ud>
+			<v:ud  v:val="VT5(#ffffff)" v:prompt="" v:nameU="BackLineColor"></v:ud>
+			<v:ud  v:val="VT0(1):26" v:prompt="" v:nameU="ItemIndex"></v:ud>
+			<v:ud  v:val="VT0(1):5" v:prompt="" v:nameU="ShowType"></v:ud>
+			<v:ud  v:val="VT0(2.244094488189):24" v:prompt="" v:nameU="ListDivLoc"></v:ud>
+		</v:userDefs>
+		<title>Primary Key Attribute</title>
+		<desc>order_id</desc>
+		<g id="shape6-14">
+			<v:textBlock  v:margins="rect(8,8,8,35)"></v:textBlock>
+			<v:textRect  width="161.58" height="28.0036" cy="109.687" cx="80.7874"></v:textRect>
+			
+				<text transform="matrix(1 0 0 1 35 112.6904)" fill="#5B9BD5" enable-background="new    " font-family="'Calibri'" font-size="10">order_id<v:paragraph></v:paragraph><v:tabList></v:tabList></text>
+		</g>
+		<g id="shape7-17" transform="translate(161.575,0)">
+			<title>Sheet.7</title>
+			<desc>int</desc>
+			<v:userDefs>
+				<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="PrimaryKey"></v:ud>
+				<v:ud  v:val="VT0(1):5" v:prompt="" v:nameU="ShowType"></v:ud>
+				<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="ShowType"></v:ud>
+			</v:userDefs>
+			<v:textBlock  v:margins="rect(8,15,8,8)"></v:textBlock>
+			<v:textRect  width="51.03" height="28.0036" cy="109.687" cx="25.5118"></v:textRect>
+			<text transform="matrix(1 0 0 1 25.1208 112.6904)" enable-background="new    " font-family="'Calibri'" font-size="10">int<v:paragraph  v:horizAlign="2"></v:paragraph><v:tabList></v:tabList></text>
+		</g>
+		<g id="shape9-20" transform="translate(7.88031,-6.00982)">
+			<title>Sheet.9</title>
+			<desc>PK</desc>
+			<v:userDefs>
+				<v:ud  v:val="VT0(1):5" v:prompt="" v:nameU="PrimaryKey"></v:ud>
+				<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="ForeignKey"></v:ud>
+			</v:userDefs>
+			<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+			<v:textRect  width="12.63" height="12.0036" cy="115.696" cx="14.3049"></v:textRect>
+			<path fill="#1E4E79" d="M1.6,121.32l2.4,2.37l1.79-1.78v-5.92h1.2l-0.6-1.181c1.739-1.322,2.077-3.805,0.754-5.544
+				c-1.323-1.738-3.805-2.076-5.544-0.754c-1.739,1.323-2.077,3.806-0.754,5.544c0.216,0.284,0.47,0.538,0.754,0.754L1,115.99h1.2
+				v0.6l-0.9,1.181l1.5,1.18v0.59l-1.2,1.19V121.32z"/>
+			
+				<text transform="matrix(1 0 0 1 7.9903 118.7002)" fill="#1E4E79" enable-background="new    " font-family="'Calibri'" font-size="10">PK<v:paragraph></v:paragraph><v:tabList></v:tabList></text>
+		</g>
+	</g>
+	<g id="shape10-24" transform="translate(18.25,-46.2536)">
+		<title>Primary Key Separator</title>
+		<v:userDefs>
+			<v:ud  v:val="VT4(Database;DbPkSeparator;DbListItem)" v:prompt="" v:nameU="msvShapeCategories"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="ContainerMargin"></v:ud>
+			<v:ud  v:val="VT0(15):26" v:prompt="" v:nameU="visVersion"></v:ud>
+			<v:ud  v:val="VT0(0):24" v:prompt="" v:nameU="ContainerMargin"></v:ud>
+		</v:userDefs>
+		
+			<path fill="none" stroke="#5592C9" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="3" stroke-dasharray="0.5,1" d="
+			M0,123.69h212.6"/>
+	</g>
+	<g id="group11-27" transform="translate(18.25,-18.25)">
+		<v:userDefs>
+			<v:ud  v:val="VT4(Database;DbAttribute;DbListItem)" v:prompt="" v:nameU="msvShapeCategories"></v:ud>
+			<v:ud  v:val="VT4(attribute name)" v:prompt="" v:nameU="AttributeName"></v:ud>
+			<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="PrimaryKey"></v:ud>
+			<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="ForeignKey"></v:ud>
+			<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="Required"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="ContainerMargin"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="WidthMin"></v:ud>
+			<v:ud  v:val="VT0(1.875):0" v:prompt="" v:nameU="UserWidth"></v:ud>
+			<v:ud  v:val="VT5(#000000)" v:prompt="" v:nameU="DarkerColor"></v:ud>
+			<v:ud  v:val="VT5(#000000)" v:prompt="" v:nameU="DarkColor"></v:ud>
+			<v:ud  v:val="VT5(1)" v:prompt="" v:nameU="BackFillColor"></v:ud>
+			<v:ud  v:val="VT5(#000000)" v:prompt="" v:nameU="BackLineColor"></v:ud>
+			<v:ud  v:val="VT0(-1):26" v:prompt="" v:nameU="ItemIndex"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="EmblOffset"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="Spacer"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="ShowType"></v:ud>
+			<v:ud  v:val="VT0(1.40625):0" v:prompt="" v:nameU="ListDivLoc"></v:ud>
+			<v:ud  v:val="VT4(user_id)" v:prompt="" v:nameU="AttributeName"></v:ud>
+			<v:ud  v:val="VT0(0):24" v:prompt="" v:nameU="ContainerMargin"></v:ud>
+			<v:ud  v:val="VT0(0):26" v:prompt="" v:nameU="WidthMin"></v:ud>
+			<v:ud  v:val="VT5(#5b9bd5)" v:prompt="" v:nameU="DarkerColor"></v:ud>
+			<v:ud  v:val="VT5(#5b9bd5)" v:prompt="" v:nameU="DarkColor"></v:ud>
+			<v:ud  v:val="VT5(#5b9bd5)" v:prompt="" v:nameU="BackFillColor"></v:ud>
+			<v:ud  v:val="VT5(#ffffff)" v:prompt="" v:nameU="BackLineColor"></v:ud>
+			<v:ud  v:val="VT0(3):26" v:prompt="" v:nameU="ItemIndex"></v:ud>
+			<v:ud  v:val="VT0(1):5" v:prompt="" v:nameU="ShowType"></v:ud>
+			<v:ud  v:val="VT0(2.244094488189):24" v:prompt="" v:nameU="ListDivLoc"></v:ud>
+		</v:userDefs>
+		<title>Attribute</title>
+		<desc>user_id</desc>
+		<g id="shape11-28">
+			<v:textBlock  v:margins="rect(8,8,8,35)"></v:textBlock>
+			<v:textRect  width="161.58" height="28.0036" cy="109.687" cx="80.7874"></v:textRect>
+			
+				<text transform="matrix(1 0 0 1 35 112.6907)" fill="#5B9BD5" enable-background="new    " font-family="'Calibri'" font-size="10">user_id<v:paragraph></v:paragraph><v:tabList></v:tabList></text>
+		</g>
+		<g id="shape12-31" transform="translate(161.575,0)">
+			<title>Sheet.12</title>
+			<desc>int</desc>
+			<v:userDefs>
+				<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="PrimaryKey"></v:ud>
+				<v:ud  v:val="VT0(1):5" v:prompt="" v:nameU="ShowType"></v:ud>
+				<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="ShowType"></v:ud>
+			</v:userDefs>
+			<v:textBlock  v:margins="rect(8,15,8,8)"></v:textBlock>
+			<v:textRect  width="51.03" height="28.0036" cy="109.687" cx="25.5118"></v:textRect>
+			<text transform="matrix(1 0 0 1 25.1208 112.6907)" enable-background="new    " font-family="'Calibri'" font-size="10">int<v:paragraph  v:horizAlign="2"></v:paragraph><v:tabList></v:tabList></text>
+		</g>
+		<g id="shape14-34" transform="translate(9.29764,-6.00982)">
+			<title>Sheet.14</title>
+			<desc>PK</desc>
+			<v:userDefs>
+				<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="PrimaryKey"></v:ud>
+				<v:ud  v:val="VT0(0):5" v:prompt="" v:nameU="ForeignKey"></v:ud>
+			</v:userDefs>
+			<v:textBlock  v:margins="rect(0,0,0,0)"></v:textBlock>
+			<v:textRect  width="12.63" height="12.0036" cy="115.696" cx="14.3049"></v:textRect>
+		</g>
+	</g>
+</g>
+</svg>
