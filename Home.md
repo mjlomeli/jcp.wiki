@@ -9,32 +9,16 @@ Welcome to JCP! In this Wiki you can find anything from the development timeline
 # Purpose
 This is a recreation of the website Etsy entirely out of Javascript with React. Its primary purpose is as a proof of concept.
 
-# Minimum Viable Product List (MVP)
-### Hosting on Heroku
-### Allow new accounts, logins, and guest/demo
-- Users can sign up, sign in, log out.
-- Users can use a demo login to try the site.
-- Users can't use certain features without logging in (checkout, comment, rate).
-### Products
-- Logged-in users can add to the cart.
-- Users can view the shopping cart.
-- Logged-in users can edit their existing cart.
-### Comments/Rating
-- Logged in users can rate a product.
-- The rating is displayed for each product.
-### Home page and Profile
-- The homepage displays a multitude of products.
-- Users have a profile of account.
-### Nav Bar
-- Users can search for other products by category.
-### Production README
-### Wireframe
-<img src="./images/wireframe.png" alt="wireframe">
-<br />
-<br />
-
 
 # Index
+### [MVP](https://github.com/mjlomeli/jcp/wiki#minimum-viable-product-list-mvp)
+&nbsp;&nbsp;&nbsp;&nbsp;**[Heroku](https://github.com/mjlomeli/jcp/wiki#hosting-on-heroku)** - The server in which the site is hosted.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Accounts](https://github.com/mjlomeli/jcp/wiki#allow-new-accounts-logins-and-guestdemo)** - Allow new accounts, logins, and guest/demo. <br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Products](https://github.com/mjlomeli/jcp/wiki#products)** - Listed details of product functionality.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Navbar](https://github.com/mjlomeli/jcp/wiki/Frontend#styles)** - Listed details of the Navbar functionality.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Readme](https://github.com/mjlomeli/jcp/wiki#production-readme)** - Listed details of the Readme.<br />
+
+
 ### [Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)
 &nbsp;&nbsp;&nbsp;&nbsp;**[Components](https://github.com/mjlomeli/jcp/wiki/Frontend#components)** - A walkthrough of the React components.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Scripts](https://github.com/mjlomeli/jcp/wiki/Frontend#scripts)** - Walkthrough with details of utilities, packages, and dependencies in JavaScript. <br />
