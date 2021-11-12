@@ -9,7 +9,8 @@
 <img src="./images/cart.svg" alt="cart">
 
 # Routes
-
+Will be updated toward the end of the project.
 # Models
-
+Will be updated toward the end of the project.
 # Controllers
+Will be updated toward the end of the project.
