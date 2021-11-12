@@ -65,4 +65,4 @@ I'm dedicating this work to my mentors who've given their knowledge and time to 
 </table>
 
 
-# [Progress](https://github.com/mjlomeli/jcp/wiki/Todos)
+# [Progress](https://github.com/mjlomeli/jcp/issues)
