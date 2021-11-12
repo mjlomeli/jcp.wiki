@@ -2,6 +2,10 @@ This is a walkthrough of my project. I'll be posting here links to each portion 
 Anything written between now and November 19th 2021 will be just a template example of a wiki template.
 Following template from: [BlueBird](https://github.com/appacademy/bluebird/wiki/mvp-list)
 
+# Progress
+[![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Completed&style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aclosed)
+[![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aopen)
+
 
 # Introduction
 Welcome to JCP! In this Wiki you can find anything from the development timeline, application logistics, and even some easter eggs about the creator and influencers. Everything about this application is here. Feel free to browse.
@@ -35,11 +39,6 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 ### [Setup](https://github.com/mjlomeli/jcp/wiki/Setup)
 &nbsp;&nbsp;&nbsp;&nbsp;**[Getting Started](https://github.com/mjlomeli/jcp/wiki/Setup#getting-started)** - Information about how to use this application.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Examples](https://github.com/mjlomeli/jcp/wiki/Setup#examples)** - Walkthrough about how to replicate this yourself.<br />
-
-
-# Progress
-[![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Completed&style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aclosed)
-[![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aopen)
 
 
 # Dedicated
