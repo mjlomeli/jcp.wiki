@@ -47,13 +47,19 @@ Listed details of CSS used.
 
 ### [Server](https://github.com/mjlomeli/jcp/wiki/Server)
 #### [Schema](https://github.com/mjlomeli/jcp/wiki/Server#schema)
+Details about the structure of the database.
 #### [Routes](https://github.com/mjlomeli/jcp/wiki/Server#routes)
+List of available paths in the server.
 #### [Models](https://github.com/mjlomeli/jcp/wiki/Server#models)
+Information about the schema's relationship.
 #### [Controllers](https://github.com/mjlomeli/jcp/wiki/Server#controllers)
+Information about each path and how it handles form data.
 
 ### [Setup](https://github.com/mjlomeli/jcp/wiki/Setup)
 #### [Getting Started](https://github.com/mjlomeli/jcp/wiki/Setup#getting-started)
+Information about how to use this application.
 #### [Examples](https://github.com/mjlomeli/jcp/wiki/Setup#examples)
+Walkthrough about how to replicate this yourself.
 
 # Dedicated
 I'm dedicating this work to my mentors who've given their knowledge and time to help make this happen. If you have time, please review their Linkedin or GitHub:
