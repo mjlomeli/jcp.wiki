@@ -1,4 +1,4 @@
-# Minimum Viable Product List (MVP)
+Minimum Viable Product List (MVP)
 ### Hosting on Heroku
 ### Allow new accounts, logins, and guest/demo
 - Users can sign up, sign in, log out.
