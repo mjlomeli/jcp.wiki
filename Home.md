@@ -36,8 +36,7 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 
 # Index
 ### [Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)
-#### [Components](https://github.com/mjlomeli/jcp/wiki/Frontend#components)
-A walkthrough of the React components.
+**[Components](https://github.com/mjlomeli/jcp/wiki/Frontend#components)** - A walkthrough of the React components.
 #### [Scripts](https://github.com/mjlomeli/jcp/wiki/Frontend#scripts)
 Walkthrough with details of utilities, packages, and dependencies in JavaScript.
 #### [Themes](https://github.com/mjlomeli/jcp/wiki/Frontend#themes)
