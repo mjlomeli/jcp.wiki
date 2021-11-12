@@ -5,8 +5,8 @@
 <img align="top" src="./images/order.svg" alt="order">
 <img align="top" src="./images/orderlist.svg" alt="orderlist">
 <br />
-<img src="./images/review.svg" alt="review">
-<img src="./images/cart.svg" alt="cart">
+<img align="top" src="./images/review.svg" alt="review">
+<img align="top" src="./images/cart.svg" alt="cart">
 
 # Routes
 Routes aren't final but they are a concept.
