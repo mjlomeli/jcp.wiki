@@ -3,8 +3,8 @@
 <img align="top" src="./images/user.svg" alt="user">
 <img align="top" src="./images/profile.svg" alt="profile">
 <br />
-<img align="top" src="./images/order.svg" alt="order">
 <img align="top" src="./images/orderlist.svg" alt="orderlist">
+<img align="top" src="./images/order.svg" alt="order">
 <br />
 <img align="top" src="./images/review.svg" alt="review">
 <img align="top" src="./images/cart.svg" alt="cart">
