@@ -1,6 +1,6 @@
 Minimum Viable Product List (MVP)
 ### Hosting on Heroku
-**JCP** &nbsp; [![VIEW SITE - DOWN](https://img.shields.io/badge/VIEW_SITE-DOWN-critical?style=for-the-badge&logo=github)](https://)
+&nbsp; [![VIEW SITE - DOWN](https://img.shields.io/badge/VIEW_SITE-DOWN-critical?style=for-the-badge&logo=github)](https://)
 ### Allow new accounts, logins, and guest/demo
 - Users can sign up, sign in, log out.
 - Users can use a demo login to try the site.
