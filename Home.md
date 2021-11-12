@@ -28,6 +28,8 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 ### Nav Bar
 - Users can search for other products by category.
 ### Production README
+<br />
+<br />
 
 
 # Index
