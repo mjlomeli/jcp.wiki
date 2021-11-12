@@ -1,6 +1,6 @@
 # Schema
-<img src="./images/user.svg" alt="user">
-<img src="./images/profile.svg" alt="profile">
+<img align="top" src="./images/user.svg" alt="user">
+<img align="top" src="./images/profile.svg" alt="profile">
 <br />
 <img src="./images/order.svg" alt="order">
 <img src="./images/orderlist.svg" alt="orderlist">
