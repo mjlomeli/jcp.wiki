@@ -11,7 +11,7 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 
 
 # Index
-### [MVP](https://github.com/mjlomeli/jcp/wiki#minimum-viable-product-list-mvp)
+### [MVP](https://github.com/mjlomeli/jcp/wiki/MVP)
 &nbsp;&nbsp;&nbsp;&nbsp;**[Heroku](https://github.com/mjlomeli/jcp/wiki#hosting-on-heroku)** - The server in which the site is hosted.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Accounts](https://github.com/mjlomeli/jcp/wiki#allow-new-accounts-logins-and-guestdemo)** - Allow new accounts, logins, and guest/demo. <br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Products](https://github.com/mjlomeli/jcp/wiki#products)** - Listed details of product functionality.<br />
