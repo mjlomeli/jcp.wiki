@@ -4,10 +4,31 @@ Following template from: [BlueBird](https://github.com/appacademy/bluebird/wiki/
 
 
 # Introduction
-Welcome to JCP!
+Welcome to JCP! In this Wiki you can find anything from the development timeline, application logistics, and even some easter eggs about the creator and influencers. Everything about this application is here. Feel free to browse.
 
 # Purpose
 This is a recreation of the website Etsy entirely out of Javascript with React. Its primary purpose is as a proof of concept.
+
+# MVP List (Minimum Viable Product)
+## 1. Hosting on Heroku
+## 2. Allow new accounts, logins, and guest/demo
+- Users can sign up, sign in, log out.
+- Users can use a demo login to try the site.
+- Users can't use certain features without logging in (checkout, comment, rate).
+## 3. Products
+- Logged-in users can add to the cart.
+- Users can view the shopping cart.
+- Logged-in users can edit their existing cart.
+## 4. Comments/Rating
+- Logged in users can rate a product.
+- The rating is displayed for each product.
+## 5. Home page and Profile
+- The homepage displays a multitude of products.
+- Users have a profile of account.
+## 6. Product Search
+- Users can search for other users through text to see that user's profile
+## 7. Production README
+
 
 # Index
 ## [Frontend]()
