@@ -14,6 +14,11 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 [![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Completed&style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aclosed)
 [![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aopen)
 
+### [Setup](https://github.com/mjlomeli/jcp/wiki/Setup)
+&nbsp;&nbsp;&nbsp;&nbsp;**[Getting Started](https://github.com/mjlomeli/jcp/wiki/Setup#getting-started)** - Information about how to use this application.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Examples](https://github.com/mjlomeli/jcp/wiki/Setup#examples)** - Walkthrough about how to replicate this yourself.<br />
+
+
 ### [MVP](https://github.com/mjlomeli/jcp/wiki/MVP)
 &nbsp;&nbsp;&nbsp;&nbsp;**[Heroku](https://github.com/mjlomeli/jcp/wiki/MVP#hosting-on-heroku)** - The server in which the site is hosted.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Accounts](https://github.com/mjlomeli/jcp/wiki/MVP#allow-new-accounts-logins-and-guestdemo)** - Allow new accounts, logins, and guest/demo. <br />
@@ -34,10 +39,6 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 &nbsp;&nbsp;&nbsp;&nbsp;**[Routes](https://github.com/mjlomeli/jcp/wiki/Server#routes)** - List of available paths in the server.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Models](https://github.com/mjlomeli/jcp/wiki/Server#models)** - Information about the schema's relationship.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Controllers](https://github.com/mjlomeli/jcp/wiki/Server#controllers)** - Information about each path and how it handles form data.<br />
-
-### [Setup](https://github.com/mjlomeli/jcp/wiki/Setup)
-&nbsp;&nbsp;&nbsp;&nbsp;**[Getting Started](https://github.com/mjlomeli/jcp/wiki/Setup#getting-started)** - Information about how to use this application.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Examples](https://github.com/mjlomeli/jcp/wiki/Setup#examples)** - Walkthrough about how to replicate this yourself.<br />
 
 
 # Dedicated
