@@ -57,7 +57,7 @@ I'm dedicating this work to my mentors who've given their knowledge and time to 
       </td>
       <td id="diego" align="center">
          <a href="https://www.linkedin.com/in/diego-chavez-784310114">
-         <img src="https://media-exp1.licdn.com/dms/image/C5603AQFmhlMVZ1ty9A/profile-displayphoto-shrink_200_200/0/1584393003171?e=1642032000&v=beta&t=wsBZu7djq4FPboXEqNawqPhIxOU410UOzxUfR72XEDQ" width="100px;" alt=""/><br />
+         <img src="https://secure.gravatar.com/avatar/883d91e6e71801506f51b55fcd83bc80?secure=true&size=300" width="100px;" alt=""/><br />
          <sub><b>Diego Chavez</b></sub></a>
       </td>
       <td id="jack" align="center">
