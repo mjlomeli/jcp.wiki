@@ -35,25 +35,25 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 
 
 # Index
-### [Frontend]()
-#### [Components]()
+### [Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)
+#### [Components](https://github.com/mjlomeli/jcp/wiki/Frontend#components)
 A walkthrough of the React components.
-#### [Scripts]()
+#### [Scripts](https://github.com/mjlomeli/jcp/wiki/Frontend#scripts)
 Walkthrough with details of utilities, packages, and dependencies in JavaScript.
-#### [Themes]()
+#### [Themes](https://github.com/mjlomeli/jcp/wiki/Frontend#themes)
 Listed details of icons, images, or animated themes.
-#### [Styles]()
+#### [Styles](https://github.com/mjlomeli/jcp/wiki/Frontend#styles)
 Listed details of CSS used.
 
-### [Server]()
-#### [Routes]()
+### [Server](https://github.com/mjlomeli/jcp/wiki/Server)
+#### [Schema](https://github.com/mjlomeli/jcp/wiki/Server#schema)
+#### [Routes](https://github.com/mjlomeli/jcp/wiki/Server#routes)
+#### [Models](https://github.com/mjlomeli/jcp/wiki/Server#models)
+#### [Controllers](https://github.com/mjlomeli/jcp/wiki/Server#controllers)
 
-#### [Models]()
-#### [Controllers]()
-
-### Setup
-#### [Getting Started]()
-#### [Examples]()
+### [Setup](https://github.com/mjlomeli/jcp/wiki/Setup)
+#### [Getting Started](https://github.com/mjlomeli/jcp/wiki/Setup#getting-started)
+#### [Examples](https://github.com/mjlomeli/jcp/wiki/Setup#examples)
 
 # Dedicated
 I'm dedicating this work to my mentors who've given their knowledge and time to help make this happen. If you have time, please review their Linkedin or GitHub:
