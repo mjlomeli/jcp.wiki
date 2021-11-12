@@ -9,7 +9,7 @@ Welcome to JCP! In this Wiki you can find anything from the development timeline
 # Purpose
 This is a recreation of the website Etsy entirely out of Javascript with React. Its primary purpose is as a proof of concept.
 
-# MVP List (Minimum Viable Product)
+# Minimum Viable Product List (MVP)
 ### Hosting on Heroku
 ### Allow new accounts, logins, and guest/demo
 - Users can sign up, sign in, log out.
