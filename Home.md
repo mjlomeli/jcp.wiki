@@ -20,6 +20,7 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 
 
 ### [Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)
+&nbsp;&nbsp;&nbsp;&nbsp;**[Wireframe](https://github.com/mjlomeli/jcp/wiki/Frontend#wireframe)** - Image concept.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Components](https://github.com/mjlomeli/jcp/wiki/Frontend#components)** - A walkthrough of the React components.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Scripts](https://github.com/mjlomeli/jcp/wiki/Frontend#scripts)** - Walkthrough with details of utilities, packages, and dependencies in JavaScript. <br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Themes](https://github.com/mjlomeli/jcp/wiki/Frontend#themes)** - Listed details of icons, images, or animated themes.<br />
