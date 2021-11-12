@@ -18,7 +18,3 @@ Minimum Viable Product List (MVP)
 ### Nav Bar
 - Users can search for other products by category.
 ### Production README
-### Wireframe
-<img src="./images/wireframe.png" alt="wireframe">
-<br />
-<br />
