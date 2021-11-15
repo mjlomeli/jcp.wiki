@@ -1,7 +1,7 @@
 # Schema
 
 
-#### ```Users```
+## ```Users```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
 | ```id```              | int      | not null, primary key     |
@@ -13,7 +13,7 @@
 - indexed on password_digest ```password_digest, unique: true```
 
 
-#### ```Profiles```
+## ```Profiles```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
 | ```user_id```              | int      | not null, primary key, foreign key     |
@@ -23,7 +23,7 @@
 - ```user_id``` references ```users```
 
 
-#### ```Products```
+## ```Products```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
 | ```id```              | int      | not null, primary key     |
@@ -34,7 +34,7 @@
 | ```updated_at```      | Datetime | not null                  |
 
 
-#### ```Reviews```
+## ```Reviews```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
 | ```user_id```              | int      | not null, primary key     |
@@ -49,7 +49,7 @@
 
 
 
-### ```Carts```
+## ```Carts```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
 | ```user_id```              | int      | not null, primary key     |
@@ -61,7 +61,7 @@
 - ```user_id``` references ```users```
 - ```product_id``` references ```products```
 
-### ```Orders```
+## ```Orders```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
 | ```id```              | int      | not null, primary key     |
