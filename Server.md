@@ -1,5 +1,6 @@
 # Schema
 
+
 #### ```Users```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
@@ -10,29 +11,19 @@
 | ```updated_at```      | Datetime | not null                  |
 - indexed on email ```email, unique: true```
 - indexed on password_digest ```password_digest, unique: true```
-- indexed on email ```email, unique: true```
 
-#### ```Profile```
+
+#### ```Profiles```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
-| ```user_id```              | int      | not null, primary key     |
+| ```user_id```              | int      | not null, primary key, foreign key     |
 | ```name```           | String   |          |
 | ```created_at```      | Datetime | not null                  |
 | ```updated_at```      | Datetime | not null                  |
+- ```user_id``` references ```users```
 
 
-#### ```Review```
-|        **name**       |    **id**   | **details**   |
-|:---------------:|:--------:|---------------------------|
-| ```user_id```              | int      | not null, primary key     |
-| ```product_id```           | int   | not null, primary key         |
-| ```rating``` | int   | not null |
-| ```comment``` | String   |  |
-| ```created_at```      | Datetime | not null                  |
-| ```updated_at```      | Datetime | not null                  |
-
-
-#### ```Product```
+#### ```Products```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
 | ```id```              | int      | not null, primary key     |
@@ -43,15 +34,49 @@
 | ```updated_at```      | Datetime | not null                  |
 
 
-
-### ```Cart```
+#### ```Reviews```
 |        **name**       |    **id**   | **details**   |
 |:---------------:|:--------:|---------------------------|
 | ```user_id```              | int      | not null, primary key     |
-| ```product_id```           | int   | not null         |
+| ```product_id```           | int   | not null, primary key         |
+| ```rating``` | int   | not null |
+| ```comment``` | String   |  |
+| ```created_at```      | Datetime | not null                  |
+| ```updated_at```      | Datetime | not null                  |
+- indexed on ```[:user_id, :product_id], unique true```
+- ```user_id``` references ```users```
+- ```product_id``` references ```products```
+
+
+
+### ```Carts```
+|        **name**       |    **id**   | **details**   |
+|:---------------:|:--------:|---------------------------|
+| ```user_id```              | int      | not null, primary key     |
+| ```product_id```           | int   | not null, primary key         |
 | ```quantity``` | int   | not null |
 | ```created_at```      | Datetime | not null                  |
 | ```updated_at```      | Datetime | not null                  |
+- indexed on ```[:user_id, :product_id], unique true```
+- ```user_id``` references ```users```
+- ```product_id``` references ```products```
+
+### ```Orders```
+|        **name**       |    **id**   | **details**   |
+|:---------------:|:--------:|---------------------------|
+| ```id```              | int      | not null, primary key     |
+| ```user_id```              | int      | not null, primary key     |
+| ```product_id```           | int   | not null, primary key         |
+| ```quantity``` | int   | not null |
+| ```created_at```      | Datetime | not null                  |
+| ```updated_at```      | Datetime | not null                  |
+- indexed on ```[:id, :user_id, :product_id], unique true```
+- ```user_id``` references ```users```
+- ```product_id``` references ```products```
+
+#### Reason for 3 way primary key
+1. Users can purchase the same product as other users (user_id, product_id).
+2. User can make multiple orders of the same product (id, user_id, product_id).
 
 
 # Routes
