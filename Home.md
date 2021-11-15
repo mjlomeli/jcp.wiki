@@ -12,6 +12,7 @@ the frontend; PostreSQL and Ruby on rails for the backend. Its primary purpose i
 
 
 <h2>Index</h2>
+
 ### [Progress](https://github.com/mjlomeli/jcp/issues)
 [![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Completed&style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aclosed)
 [![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aopen)
