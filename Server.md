@@ -1,13 +1,58 @@
 # Schema
 
-<img align="top" src="./images/user.svg" alt="user">
-<img align="top" src="./images/profile.svg" alt="profile">
-<br />
-<img align="top" src="./images/orderlist.svg" alt="orderlist">
-<img align="top" src="./images/order.svg" alt="order">
-<br />
-<img align="top" src="./images/review.svg" alt="review">
-<img align="top" src="./images/cart.svg" alt="cart">
+#### ```Users```
+|        **name**       |    **id**   | **details**   |
+|:---------------:|:--------:|---------------------------|
+| ```id```              | int      | not null, primary key     |
+| ```email```           | String   | not null, indexed, unique |
+| ```password_digest``` | String   | not null, indexed, unique |
+| ```created_at```      | Datetime | not null                  |
+| ```updated_at```      | Datetime | not null                  |
+- indexed on email ```email, unique: true```
+- indexed on password_digest ```password_digest, unique: true```
+- indexed on email ```email, unique: true```
+
+#### ```Profile```
+|        **name**       |    **id**   | **details**   |
+|:---------------:|:--------:|---------------------------|
+| ```user_id```              | int      | not null, primary key     |
+| ```name```           | String   |          |
+| ```created_at```      | Datetime | not null                  |
+| ```updated_at```      | Datetime | not null                  |
+
+
+#### ```Review```
+|        **name**       |    **id**   | **details**   |
+|:---------------:|:--------:|---------------------------|
+| ```user_id```              | int      | not null, primary key     |
+| ```product_id```           | int   | not null, primary key         |
+| ```rating``` | int   | not null |
+| ```comment``` | String   |  |
+| ```created_at```      | Datetime | not null                  |
+| ```updated_at```      | Datetime | not null                  |
+
+
+#### ```Product```
+|        **name**       |    **id**   | **details**   |
+|:---------------:|:--------:|---------------------------|
+| ```id```              | int      | not null, primary key     |
+| ```name```           | String   | not null         |
+| ```price``` | float   | not null |
+| ```description```           | String   | not null      |
+| ```created_at```      | Datetime | not null                  |
+| ```updated_at```      | Datetime | not null                  |
+
+
+
+### ```Cart```
+|        **name**       |    **id**   | **details**   |
+|:---------------:|:--------:|---------------------------|
+| ```user_id```              | int      | not null, primary key     |
+| ```product_id```           | int   | not null         |
+| ```quantity``` | int   | not null |
+| ```created_at```      | Datetime | not null                  |
+| ```updated_at```      | Datetime | not null                  |
+
 
 # Routes
 Routes aren't final but they are a concept.
