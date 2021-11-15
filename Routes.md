@@ -1,4 +1,4 @@
-<h1>Routes</h1>
+<h2>Routes</h2>
 Routes aren't final but they are a concept.
 
 #### Users
@@ -17,7 +17,7 @@ Routes aren't final but they are a concept.
 - ```GET /api/users/id/order/id``` - Gets an order (to be modified).
 - ```POST /api/users/id/order/id``` - Adds an order (to be modified).
 
-<h1>Models</h1>
+<h2>Models</h2>
 Will be updated in between or toward the end of the project.
-<h1>Controllers</h1>
+<h2>Controllers</h2>
 Will be updated in between or toward the end of the project.
