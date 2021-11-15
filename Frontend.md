@@ -2,11 +2,11 @@
 <img src="./images/wireframe.png" alt="wireframe">
 <br />
 
-# Components
+<h1>Components</h1>
 Will be updated toward the end of the project.
-# Scripts
+<h1>Scripts</h1>
 Will be updated toward the end of the project.
-# Themes
+<h1>Themes</h1>
 Will be updated toward the end of the project.
-# Styles
+<h1>Styles</h1>
 Will be updated toward the end of the project.
