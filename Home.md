@@ -3,13 +3,15 @@ Anything written between now and November 19th 2021 will be just a template exam
 Following template from: [BlueBird](https://github.com/appacademy/bluebird/wiki/mvp-list)
 
 <h2>Introduction</h2>
-Welcome to JCP! In this Wiki you can find anything from the development timeline, application logistics, and even some easter eggs about the creator and influencers. Everything about this application is here. Feel free to browse.
+Welcome to JCP! In this Wiki you can find anything from the development timeline, application logistics, 
+and even some easter eggs about the creator and influencers. Everything about this application is here. Feel free to browse.
 
-# Purpose
-This is a recreation of the website Etsy entirely out of Javascript with React. Its primary purpose is as a proof of concept.
+<h2>Purpose</h2>
+This is a recreation of the website Etsy entirely out of CSS, HTML, Javascript, React.js, and Redux.js for
+the frontend; PostreSQL and Ruby on rails for the backend. Its primary purpose is as a proof of concept.
 
 
-# Index
+<h2>Index</h2>
 ### [Progress](https://github.com/mjlomeli/jcp/issues)
 [![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Completed&style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aclosed)
 [![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aopen)
@@ -42,7 +44,7 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 &nbsp;&nbsp;&nbsp;&nbsp; List of available paths in the server.<br />
 
 
-# Dedicated
+<h2>Dedicated</h2>
 I'm dedicating this work to my mentors who've given their knowledge and time to help make this happen. If you have time, please review their Linkedin or GitHub:
 
 <table>
