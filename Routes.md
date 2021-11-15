@@ -1,5 +1,6 @@
 <h1>Routes</h1>
 Routes aren't final but they are a concept.
+
 #### Users
 - ```GET /api/users``` - Returns the user information of the User (to be modified).
 - ```POST /api/users``` - Sign up.
