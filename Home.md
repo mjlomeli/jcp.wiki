@@ -34,11 +34,12 @@ This is a recreation of the website Etsy entirely out of Javascript with React. 
 &nbsp;&nbsp;&nbsp;&nbsp;**[Themes](https://github.com/mjlomeli/jcp/wiki/Frontend#themes)** - Listed details of icons, images, or animated themes.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Styles](https://github.com/mjlomeli/jcp/wiki/Frontend#styles)** - Listed details of CSS used.<br />
 
-### [Server](https://github.com/mjlomeli/jcp/wiki/Server)
-&nbsp;&nbsp;&nbsp;&nbsp;**[Schema](https://github.com/mjlomeli/jcp/wiki/Server#schema)** - Details about the structure of the database.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Routes](https://github.com/mjlomeli/jcp/wiki/Server#routes)** - List of available paths in the server.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Models](https://github.com/mjlomeli/jcp/wiki/Server#models)** - Information about the schema's relationship.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Controllers](https://github.com/mjlomeli/jcp/wiki/Server#controllers)** - Information about each path and how it handles form data.<br />
+### [Schema](https://github.com/mjlomeli/jcp/wiki/Schema)
+&nbsp;&nbsp;&nbsp;&nbsp; Details about the structure of the database.<br />
+
+
+### [Routes](https://github.com/mjlomeli/jcp/wiki/Routes)
+&nbsp;&nbsp;&nbsp;&nbsp; List of available paths in the server.<br />
 
 
 # Dedicated
