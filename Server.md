@@ -12,6 +12,7 @@
 - indexed on email ```email, unique: true```
 - indexed on password_digest ```password_digest, unique: true```
 
+<br />
 
 ## ```Profiles```
 |        **name**       |    **id**   | **details**   |
@@ -22,6 +23,7 @@
 | ```updated_at```      | Datetime | not null                  |
 - ```user_id``` references ```users```
 
+<br />
 
 ## ```Products```
 |        **name**       |    **id**   | **details**   |
@@ -33,6 +35,7 @@
 | ```created_at```      | Datetime | not null                  |
 | ```updated_at```      | Datetime | not null                  |
 
+<br />
 
 ## ```Reviews```
 |        **name**       |    **id**   | **details**   |
@@ -47,6 +50,7 @@
 - ```user_id``` references ```users```
 - ```product_id``` references ```products```
 
+<br />
 
 
 ## ```Carts```
@@ -60,6 +64,8 @@
 - indexed on ```[:user_id, :product_id], unique true```
 - ```user_id``` references ```users```
 - ```product_id``` references ```products```
+
+<br />
 
 ## ```Orders```
 |        **name**       |    **id**   | **details**   |
