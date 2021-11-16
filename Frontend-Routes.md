@@ -1,14 +1,14 @@
 Routes aren't final but they are a concept.
 
 #### Users
-- ```GET /api/users``` - Returns the user information of the User (to be modified).
-- ```POST /api/users``` - Sign up.
-#### Session
-- ```GET /api/users``` - Login.
-- ```POST /api/users``` - Logout.
+- ```GET /users/:id``` - Directs to the profile page.
+- ```GET /users/:user_id/review/:review_id``` - Gets the user's product review
+- ```GET /users/:user_id/review/:review_id/edit``` - User may edit a review
+- ```GET /users/:user_id/review/:review_id/delete``` - User may delete a review
+- ```GET /users/:user_id/review/:review_id/new``` - User creates a new review
 #### Review
-- ```GET /api/users``` - Returns the reviews of a user (to be modified).
-- ```POST /api/users/product_id``` - Writes a review of a product.
+- ```GET /review/:review_id/``` - Gets the user's review of a product.
+- ```GET /review/product_id``` - 
 #### Cart
 - ```UPDATE /api/users/id/product/id``` - Adds a product to the cart (to be modified).
 - ```DELETE /api/users/id/product/id``` - Removes a product from the cart.
