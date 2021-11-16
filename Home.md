@@ -75,7 +75,6 @@ I'm dedicating this work to my mentors who've given their knowledge and time to 
          <a href="https://github.com/mwmadsen67">
          <img src="https://avatars.githubusercontent.com/u/45531900?v=4" width="100px;" alt=""/><br />
          <sub><b>Mike Madsen</b></sub></a><br />
-         <label>Debugging</label>
       </td>
    </tr>
 </table>
