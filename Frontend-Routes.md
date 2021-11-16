@@ -1,4 +1,3 @@
-<h2>Routes</h2>
 Routes aren't final but they are a concept.
 
 #### Users
