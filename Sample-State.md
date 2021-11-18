@@ -62,8 +62,8 @@ This is still to be corrected. I'm still getting the hang of redux.
       }
   },
   ui: {
-    loading: true/false,    // Not sure what these are yet
-    modal: true/false       // Not sure what these are yet
+    loading: true/false,
+    modal: true/false
   },
   errors: {
     login: ["Invalid username or password."],
