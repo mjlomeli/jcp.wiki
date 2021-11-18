@@ -14,6 +14,7 @@ the frontend; PostreSQL and Ruby on rails for the backend. Its primary purpose i
 <h2>Index</h2>
 
 ### [Progress](https://github.com/mjlomeli/jcp/issues)
+[![Project - Management](https://img.shields.io/badge/Project-Management-2ea44f?style=for-the-badge&logo=Databricks&logoColor=cyan)](https://github.com/users/mjlomeli/projects/1)
 [![GitHub closed issues](https://img.shields.io/github/issues-closed/mjlomeli/jcp?label=Completed&style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aclosed)
 [![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aopen)
 
