@@ -42,7 +42,7 @@ This is still to be corrected. I'm still getting the hang of redux.
               id: 1, 
               user_id: 3, 
               product_id: 1, 
-              rating: 3, 
+              rating: 5, 
               comment: "Absolutely love it!"
           },
           '2': {
@@ -56,7 +56,7 @@ This is still to be corrected. I'm still getting the hang of redux.
               id: 3,
               user_id: 1,
               product_id: 3,
-              rating: 5,
+              rating: 3,
               comment: "Price is too high for the quality but still nice to have."
           }
       }
