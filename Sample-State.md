@@ -40,22 +40,22 @@ This is still to be corrected. I'm still getting the hang of redux.
       reviews: { 
           '1': { 
               id: 1, 
-              user_id: 3, 
-              product_id: 1, 
+              userId: 3, 
+              productId: 1, 
               rating: 5, 
               comment: "Absolutely love it!"
           },
           '2': {
               id: 2,
-              user_id: 2,
-              product_id: 2,
+              userId: 2,
+              productId: 2,
               rating: 5,
               comment: "My kids can't agree more! Roar!"
           },
           '3': {
               id: 3,
-              user_id: 1,
-              product_id: 3,
+              userId: 1,
+              productId: 3,
               rating: 3,
               comment: "Price is too high for the quality but still nice to have."
           }
