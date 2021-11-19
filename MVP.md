@@ -6,21 +6,15 @@ Minimum Viable Product List (MVP)
 - Users can use a demo login to try the site.
 - Users can't use certain features without logging in (checkout, review).
 
-<br />
-
 ### Products
 - Users will be able to view products.
 - Products lists description and price.
-
-<br />
 
 ### Reviews
 - Logged in users can rate a product.
 - The rating is displayed for each product.
 - Comments about the product can be provided.
 - A user may update/delete a review.
-
-<br />
 
 ### Shopping Cart
 - Logged-in users can add to the cart.
