@@ -4,6 +4,7 @@
   **Components:**
     ```jsx
     <UserIndex>
+  
     <UserShow>
         <UserForm>
     </UserShow>
@@ -15,12 +16,12 @@
 
   **Components:**
     ```jsx 
-    <ProductIndex />
-    <ProductForm />
+    <ProductIndex>
+    <ProductForm>
     
     <ProductShow>
         <ReviewList>
-            <ReviewForm />
+            <ReviewForm>
         </ReviewList>
     </ ProductShow>
   ```
