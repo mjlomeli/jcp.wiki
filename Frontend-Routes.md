@@ -23,7 +23,7 @@
         <ReviewList>
             <ReviewForm>
         </ReviewList>
-    </ ProductShow>
+    </ProductShow>
   ```
 
 ### Cart
@@ -32,6 +32,6 @@
   **Components:**
     ```jsx 
     <CartIndex>
-        <CartIndexItem />
-    </ CartIndex>
+        <CartIndexItem>
+    </CartIndex>
     ```
