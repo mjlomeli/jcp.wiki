@@ -3,27 +3,30 @@
 
   **Component Tree:**
     ```jsx
-    <UserIndex>
-  
     <UserShow>
+        <ReviewsIndex>
+             <ReviewsShow> // has delete
+             <ReviewsForm> // has edit too
+        </ReviewsIndex>
         <UserForm>
     </UserShow>
     ```
 
-### Product
-- ```/product``` - Gets the product index page.
-- ```/product/:productId``` - Gets the product show page.
+### Products
+- ```/products``` - Gets the product index page.
+- ```/products/:productId``` - Gets the product show page.
 
   **Component Tree:**
     ```jsx 
-    <ProductIndex>
-    <ProductForm>
+    <ProductsIndex>
+        <ProductsForm>
     
-    <ProductShow>
-        <ReviewList>
-            <ReviewForm>
-        </ReviewList>
-    </ProductShow>
+        <ProductsShow>
+            <ReviewList>
+                <ReviewForm>
+            </ReviewList>
+        </ProductsShow>
+    </ProductsIndex>
   ```
 
 ### Cart
