@@ -5,8 +5,8 @@
     ```jsx
     <UserIndex />
     <UserShow>
-        <UserForm />
-    </ UserShow>
+        <UserForm>
+    </UserShow>
     ```
 
 ### Product
