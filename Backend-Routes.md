@@ -13,8 +13,8 @@
 - ```DELETE /api/products/:product_id``` - Removes a product.
 ##### Review
 - ```GET /api/users/:user_id/reviews``` - Fetches the reviews from a user.
+- ```GET /api/products/:product_id/reviews``` - Fetches a product's reviews.
 - ```PATCH /api/users/:user_id/products/:product_id/reviews``` - Updates a product's review from a user.
-- ```POST /api/products/:product_id/reviews``` - Fetches a product's reviews.
 ##### Cart
 - ```GET /api/users/:user_id/carts``` - Gets the cart items.
 - ```POST /api/users/:user_id/carts/:cart_item_id``` - Adds a product to the cart.
