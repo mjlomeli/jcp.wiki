@@ -1,5 +1,4 @@
 
-This is still to be corrected. I'm still getting the hang of redux.
 ```javascript
 {
   entities: {
