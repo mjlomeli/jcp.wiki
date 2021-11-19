@@ -4,8 +4,10 @@
   **Components:**
     ```jsx
     <UserIndex />
-    <UserShow />
-    <UserForm />
+  
+    <UserShow>
+        <UserForm />
+    </UserShow>
     ```
 
 ### Product
@@ -15,10 +17,13 @@
   **Components:**
     ```jsx 
     <ProductIndex />
-    <ProductShow />
-    <ProductForm />  
-    <ReviewList />
-    <ReviewForm />
+    <ProductForm />
+    
+    <ProductShow>
+        <ReviewList>
+            <ReviewForm />
+        </ReviewList>
+    </ProductShow>
   ```
 
 ### Cart
@@ -26,6 +31,7 @@
 
   **Components:**
     ```jsx 
-    <CartIndex />
-    <CartIndexItem />
+    <CartIndex>
+        <CartIndexItem />
+    </CartIndex>
     ```
