@@ -30,8 +30,3 @@
 #### Order
 - ```GET /api/users/:user_id/order/:order_id``` - Gets an order.
 - ```POST /api/users/:user_id/order``` - Adds an order.
-
-<h2>Models</h2>
-Will be updated in between or toward the end of the project.
-<h2>Controllers</h2>
-Will be updated in between or toward the end of the project.
