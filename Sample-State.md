@@ -1,5 +1,5 @@
 
-```javascript
+```css
 {
   entities: {
       products: { 
