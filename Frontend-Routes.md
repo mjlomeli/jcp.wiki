@@ -4,7 +4,6 @@
   **Components:**
     ```jsx
     <UserIndex />
-  
     <UserShow>
         <UserForm />
     </UserShow>
