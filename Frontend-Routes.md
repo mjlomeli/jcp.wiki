@@ -6,7 +6,7 @@
     <UserIndex />
     <UserShow>
         <UserForm />
-    </UserShow>
+    </ UserShow>
     ```
 
 ### Product
@@ -22,7 +22,7 @@
         <ReviewList>
             <ReviewForm />
         </ReviewList>
-    </ProductShow>
+    </ ProductShow>
   ```
 
 ### Cart
@@ -32,5 +32,5 @@
     ```jsx 
     <CartIndex>
         <CartIndexItem />
-    </CartIndex>
+    </ CartIndex>
     ```
