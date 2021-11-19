@@ -1,7 +1,7 @@
 ### Users
 - ```/users/:userId``` - Directs to the profile page.
 
-  **Component Hierarchy:**
+  **Component Tree:**
     ```jsx
     <UserIndex>
   
@@ -14,7 +14,7 @@
 - ```/product``` - Gets the product index page.
 - ```/product/:productId``` - Gets the product show page.
 
-  **Component Hierarchy:**
+  **Component Tree:**
     ```jsx 
     <ProductIndex>
     <ProductForm>
@@ -29,7 +29,7 @@
 ### Cart
 - ```/cart``` - Gets the user's cart.
 
-  **Component Hierarchy:**
+  **Component Tree:**
     ```jsx 
     <CartIndex>
         <CartIndexItem>
