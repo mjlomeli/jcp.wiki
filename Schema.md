@@ -77,7 +77,3 @@
 - ```user_id``` references ```users```
 - ```product_id``` references ```products```
 
-#### Reason for 3 way primary key
-Users can purchase the same product as other users and this can be satisfied with a 2-way primary key
-```[:user_id, :product_id]```, but a 3 way primary key satisfies a user making multiple orders of the
-same product ```[:id, :user_id, :product_id]```.
