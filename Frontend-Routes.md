@@ -3,7 +3,7 @@
 
   **Components:**
     ```jsx
-    <UserIndex />
+    <UserIndex>
     <UserShow>
         <UserForm>
     </UserShow>
