@@ -54,7 +54,7 @@ I'm dedicating this work to my mentors who've given their knowledge and time to 
   <tr>
       <td id="charis" align="center">
          <a href="https://github.com/Eruanne2">
-         <img src="https://avatars.githubusercontent.com/u/67379065?v=4" width="100px;" alt=""/><br />
+         <img src="./images/easter-egg-profile.gif" width="100px;" alt=""/><br />
          <sub><b>Charis Ginn</b></sub></a>
       </td>
       <td id="paulo" align="center">
