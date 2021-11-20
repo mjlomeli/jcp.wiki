@@ -5,8 +5,7 @@
     ```jsx
     <UserShow>
         <ReviewsIndex>
-             <ReviewsShow> // has delete
-             <ReviewsForm> // has edit too
+             <ReviewsIndexItem>
         </ReviewsIndex>
         <UserForm>
     </UserShow>
