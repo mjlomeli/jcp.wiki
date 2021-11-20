@@ -21,9 +21,9 @@
         <ProductsForm>
     
         <ProductsShow>
-            <ReviewList>
-                <ReviewForm>
-            </ReviewList>
+            <ReviewIndex>
+                <ReviewIndexItem>
+            </ReviewIndex>
         </ProductsShow>
     </ProductsIndex>
   ```
