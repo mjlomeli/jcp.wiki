@@ -1,6 +1,6 @@
 Minimum Viable Product List (MVP)
 ### Hosting on Heroku
-[![VIEW SITE - DOWN](https://img.shields.io/badge/VIEW_SITE-DOWN-critical?style=for-the-badge&logo=heroku)](#)
+[![VIEW SITE - AVAILABLE](https://img.shields.io/badge/VIEW_SITE-AVAILABLE-2ea44f?style=for-the-badge&logo=heroku)](https://jcp-crafter.herokuapp.com/)
 ### Allow new accounts, logins, and guest/demo &nbsp;&nbsp; ![Relative date](https://img.shields.io/date/1637488800?color=555555&label=%20DUE%20&style=flat-square)
 - Users can sign up, sign in, log out.
 - Users can use a demo login to try the site.
