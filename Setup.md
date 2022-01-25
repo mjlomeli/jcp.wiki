@@ -46,9 +46,7 @@ Every Etsy API request begins with the base URL:
 | --- | --- | --- |
 | [Find Shipping](https://www.etsy.com/developers/documentation/reference/shippinginfo#method_findalllistingshippingprofileentries) | ```/listings/:listing_id/shipping/info``` | Retrieves a set of ShippingProfileEntries objects associated to a Listing. |
 | [Get Shipping](https://www.etsy.com/developers/documentation/reference/shippinginfo#method_getshippinginfo) | ```/shipping/info/:shipping_info_id``` | Retrieves a ShippingInfo by id. |
-| []() | ```/``` | |
-| []() | ```/``` | |
-| []() | ```/``` | |
+
 
 
 ### [Shops](https://www.etsy.com/developers/documentation/reference/shop)
@@ -56,10 +54,11 @@ Every Etsy API request begins with the base URL:
 | Name | Path | Description |
 | --- | --- | --- |
 | [Find Shop](https://www.etsy.com/developers/documentation/reference/shop#method_findallshops) | ```/shops``` | Finds all Shops. If there is a keywords parameter, finds shops with shop_name starting with keywords.|
+| [Find Shop](https://www.etsy.com/developers/documentation/reference/shop#method_findallshops) | ```/shops?shop_name=<query>``` | Finds all Shops. If there is a keywords parameter, finds shops with shop_name starting with keywords.|
 | [Get Shop](https://www.etsy.com/developers/documentation/reference/shop#method_getshop) | ```/shops/:shop_id``` | Retrieves a Shop by id. |
 | [Listing Shop](https://www.etsy.com/developers/documentation/reference/shop#method_getlistingshop) | ```/shops/listing/:listing_id``` | Retrieves a shop by a listing id. |
 | [Find User Shop](https://www.etsy.com/developers/documentation/reference/shop#method_findallusershops) | ```/users/:user_id/shops``` | Retrieves a set of Shop objects associated to a User. |
-| []() | ```/``` | |
+| [About](https://www.etsy.com/developers/documentation/reference/shopabout#method_getshopabout) | ```/shops/:shop_id/about``` | Retrieves a ShopAbout object associated to a Shop. |
 
 
 ### [Users](https://www.etsy.com/developers/documentation/reference/user)
@@ -70,3 +69,10 @@ Every Etsy API request begins with the base URL:
 | [Get User](https://www.etsy.com/developers/documentation/reference/user#method_getuser) | ```/users/:user_id``` | Retrieves a User by id. |
 | [Profile](https://www.etsy.com/developers/documentation/reference/userprofile#method_finduserprofile) | ```/users/:user_id/profile``` | Returns the UserProfile object associated with a User. |
 | [Find User Shop](https://www.etsy.com/developers/documentation/reference/shop#method_findallusershops) | ```/users/:user_id/shops``` | Retrieves a set of Shop objects associated to a User. |
+
+
+### [Feedback](https://www.etsy.com/developers/documentation/reference/feedback)
+
+| Name | Path | Description |
+| --- | --- | --- |
+| [Find Feedback](https://www.etsy.com/developers/documentation/reference/feedback#method_findalluserfeedbackasbuyer) | ```/users/:user_id/feedback/as-buyer``` | Retrieves a set of Feedback objects associated to a User.|
