@@ -15,3 +15,7 @@
 ### Search Bar
 
 <img src="./images/searchbar.gif" alt="searchbar.gif"/><br />
+
+### Cart
+
+<img src="./images/cart.gif" alt="cart.gif"/><br />
