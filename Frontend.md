@@ -3,4 +3,11 @@
 <br />
 
 <h2>Components</h2>
-Will be updated toward the end of the project.
+### Login
+<img src="./images/login.gif" alt="login.gif"/><br />
+
+### Favorites
+<img src="./images/favorites.gif" alt="favorites.gif"/><br />
+
+### Search Bar
+<img src="./images/searchbar.gif" alt="searchbar.gif"/><br />
