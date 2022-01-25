@@ -8,6 +8,8 @@ Following template from: [BlueBird](https://github.com/appacademy/bluebird/wiki/
 Welcome to JCP! In this Wiki you can find anything from the development timeline, application logistics, 
 and even some easter eggs about the creator and influencers. Everything about this application is here. Feel free to browse.
 
+<img src="./images/walkthrough.gif" alt=""/><br />
+
 <h2>Purpose</h2>
 This is a recreation of the website Etsy entirely out of CSS, HTML, Javascript, React.js, and Redux.js for
 the frontend; PostreSQL and Ruby on rails for the backend. Its primary purpose is as a proof of concept.
