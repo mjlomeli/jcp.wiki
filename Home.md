@@ -8,6 +8,7 @@ Following template from: [BlueBird](https://github.com/appacademy/bluebird/wiki/
 Welcome to JCP! In this Wiki you can find anything from the development timeline, application logistics, 
 and even some easter eggs about the creator and influencers. Everything about this application is here. Feel free to browse.
 
+<br />
 <img src="./images/walkthrough.gif" alt="walkthrough.gif"/><br />
 
 <h2>Purpose</h2>
