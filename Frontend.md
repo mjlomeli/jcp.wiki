@@ -6,7 +6,7 @@
 
 # Indexing
 
-<img src="./images/indexing.png" alt="indexing" width="200px">
+<img src="./images/indexing.png" alt="indexing">
 
 ### Login
 I utilized a modal approach using Redux to create a popup of the login or registration
