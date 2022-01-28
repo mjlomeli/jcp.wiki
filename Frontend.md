@@ -69,7 +69,7 @@ includes the image and title of the product.
 In this example, it creates a 5xn checkered board product listing.
 
 ```jsx
-<SelectionsFull productIds={[1,2,3,4,5]} numCols={5}/>
+<SelectionsCircular productIds={[1,2,3,4,5]} numCols={5}/>
 ```
 
 <img src="./images/selection_circular.png" alt="login.gif"/><br />
@@ -125,5 +125,5 @@ In this example, it creates a 5xn checkered board product listing.
 <SelectionsThumbnails productIds={[1,2,3,4,5,6,7,8,9,10]} numCols={5}/>
 ```
 
-<img src="./images/selection_thumbnails.png" alt="login.gif"/><br />
+<img src="./images/selection_thumbnail.png" alt="thumbnails"/><br />
 
