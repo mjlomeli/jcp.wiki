@@ -37,11 +37,9 @@ the frontend; PostreSQL and Ruby on rails for the backend. Its primary purpose i
 
 
 ### [Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)
-&nbsp;&nbsp;&nbsp;&nbsp;**[Wireframe](https://github.com/mjlomeli/jcp/wiki/Frontend#wireframe)** - Image concept.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Wireframe](https://github.com/mjlomeli/jcp/wiki/Frontend)** - Image concept before the application was created.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Indexing](https://github.com/mjlomeli/jcp/wiki/Frontend#indexing)** - Listed about how the application uses indexing.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Components](https://github.com/mjlomeli/jcp/wiki/Frontend#components)** - A walkthrough of the React components.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Scripts](https://github.com/mjlomeli/jcp/wiki/Frontend#scripts)** - Walkthrough with details of utilities, packages, and dependencies in JavaScript. <br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Themes](https://github.com/mjlomeli/jcp/wiki/Frontend#themes)** - Listed details of icons, images, or animated themes.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Styles](https://github.com/mjlomeli/jcp/wiki/Frontend#styles)** - Listed details of CSS used.<br />
 
 ### [Schema](https://github.com/mjlomeli/jcp/wiki/Schema)
 &nbsp;&nbsp;&nbsp;&nbsp; Details about the structure of the database.<br />

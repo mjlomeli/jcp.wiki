@@ -2,7 +2,6 @@
 <img src="./images/wireframe.png" alt="wireframe">
 <br />
 
-# Components
 
 # Indexing
 Upon successful rendering of the website, the application immediately makes use of the 
@@ -46,6 +45,8 @@ getLike(word); // => Object
 
 <img src="./images/searchbar.gif" alt="searchbar.gif"/><br />
 
+
+# Components
 
 ## Login
 I utilized a modal approach using Redux to create a popup of the login or registration
