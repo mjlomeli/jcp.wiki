@@ -5,10 +5,47 @@
 # Components
 
 # Indexing
+Upon successful rendering of the website, the application immediately makes use of the 
+browser's web api's to run the remainder of the website's components. Essentially this operation
+is deferred until the stack is cleared. This allows me to make predictive fetches using spatial 
+locality while being conscientious of the event loop.
+
+## Indexing includes:
+* Making the Search bar's index
+* Tab contents pre-rendered
+* Current page products pre-render for product page
 
 <img src="./images/indexing.png" alt="indexing">
 
-### Login
+## Search Bar
+The search bar uses a trie tree to make an index of searched items. Searching for items
+is case-insensitive. 
+
+### isMember
+Checks if an exact input is in the trie tree.
+
+```javascript
+isMember(word); // => True or False
+```
+
+### isLike
+Checks if there is some resemblance of the query in the trie tree. It allows for
+case-insensitive searches.
+
+```javascript
+isLike(word); // => True or False
+```
+
+### getLike
+Returns the product object if the isLike query passes. 
+```javascript
+getLike(word); // => Object
+```
+
+<img src="./images/searchbar.gif" alt="searchbar.gif"/><br />
+
+
+## Login
 I utilized a modal approach using Redux to create a popup of the login or registration
 on any location of the page. Using any of the createLogin or createRegister will initiate
 the Login or Register component.
@@ -20,14 +57,69 @@ createRegsiter: () => dispatch(createRegister())
 
 <img src="./images/login.gif" alt="login.gif"/><br />
 
-### Favorites
+## Pages: Home, Favorites, Cart, Product
+All pages makes use of a theme component. Theme components are styles of
+components (a.k.a templates) which I've created which may be re-used.
 
-<img src="./images/favorites.gif" alt="favorites.gif"/><br />
+### SelectionsCircular
+This produces the smallest thumbnail available to create a listing, which
+includes the image and title of the product.
+In this example, it creates a 5xn checkered board product listing.
 
-### Search Bar
+```jsx
+<SelectionsFull productIds={[1,2,3,4,5]} numCols={5}/>
+```
 
-<img src="./images/searchbar.gif" alt="searchbar.gif"/><br />
+<img src="./images/selection_circular.png" alt="login.gif"/><br />
 
-### Cart
+### SelectionsFull
+This produces a large bordered thumbnail to create a listing only including the image and price.
+In this example, it creates a 5xn checkered board product listing along with the first
+product being the main showcased.
 
-<img src="./images/cart.gif" alt="cart.gif"/><br />
+```jsx
+<SelectionsFull productIds={[1,2,3,4,5,6,7,8,9]} numCols={5}/>
+```
+
+<img src="./images/selection_full.png" alt="login.gif"/><br />
+
+### SelectionsLarge
+This produces the largest thumbnail available to create a listing, which
+includes the price, rating, and title of the product.
+In this example, it creates a 5xn checkered board product listing.
+
+```jsx
+<SelectionsLarge productIds={[1,2,3,4,5,6,7,8,9,10]} numCols={5}/>
+```
+
+<img src="./images/selection_large.png" alt="login.gif"/><br />
+
+### SelectionsMedium
+This produces a medium thumbnail to create a listing only including the image. 
+In this example, it creates a 5xn checkered board product listing.
+
+```jsx
+<SelectionsMedium productIds={[1,2,3]} numCols={5}/>
+```
+
+<img src="./images/selection_medium.png" alt="login.gif"/><br />
+
+### SelectionsSmall
+This produces a small thumbnail to create a listing only including the image. 
+In this example, it creates a 5xn checkered board product listing.
+
+```jsx
+<SelectionsSmall productIds={[1,2,3]} numCols={5}/>
+```
+
+<img src="./images/selection_small.png" alt="login.gif"/><br />
+
+
+### SelectionsThumbnails
+This produces a medium square-like thumbnail to create a listing only including the image.
+In this example, it creates a 5xn checkered board product listing.
+
+```jsx
+<SelectionsThumbnails productIds={[1,2,3]} numCols={5}/>
+```
+
