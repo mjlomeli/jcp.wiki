@@ -2,9 +2,21 @@
 <img src="./images/wireframe.png" alt="wireframe">
 <br />
 
-<h2>Components</h2>
+# Components
+
+# Indexing
+
+<img src="./images/indexing.png" alt="indexing" width="200px">
 
 ### Login
+I utilized a modal approach using Redux to create a popup of the login or registration
+on any location of the page. Using any of the createLogin or createRegister will initiate
+the Login or Register component.
+
+```javascript
+createLogin: () => dispatch(createLogin())
+createRegsiter: () => dispatch(createRegister())
+```
 
 <img src="./images/login.gif" alt="login.gif"/><br />
 
