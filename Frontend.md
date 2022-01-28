@@ -87,8 +87,7 @@ In this example, it creates a 5xn checkered board product listing.
 
 ### SelectionsLarge
 This produces a large bordered thumbnail to create a listing only including the image and price.
-In this example, it creates a 5xn checkered board product listing along with the first
-product being the main showcased.
+In this example, it creates a 5xn checkered board product listing.
 
 ```jsx
 <SelectionsLarge productIds={[1,2,3,4,5,6]} numCols={5}/>
@@ -97,8 +96,9 @@ product being the main showcased.
 <img src="./images/selection_large.png" alt="login.gif"/><br />
 
 ### SelectionsMedium
-This produces a medium thumbnail to create a listing only including the image. 
-In this example, it creates a 5xn checkered board product listing.
+This produces a medium thumbnail to create a listing only including the image and price.
+The first product will be the main showcased. In this example, it creates a 5xn checkered 
+board product listing.
 
 ```jsx
 <SelectionsMedium productIds={[1,2,3,4,5,6,7,8,9]} numCols={5}/>
@@ -108,7 +108,7 @@ In this example, it creates a 5xn checkered board product listing.
 
 ### SelectionsSmall
 This produces a small thumbnail to create a listing only including the image. 
-In this example, it creates a 5xn checkered board product listing.
+In this example, it creates a 6xn checkered board product listing.
 
 ```jsx
 <SelectionsSmall productIds={[1,2,3,4,5,6]} numCols={6}/>
@@ -118,7 +118,7 @@ In this example, it creates a 5xn checkered board product listing.
 
 
 ### SelectionsThumbnails
-This produces a medium square-like thumbnail to create a listing only including the image.
+This produces a medium square-like thumbnail to create a listing only including the image and price.
 In this example, it creates a 5xn checkered board product listing.
 
 ```jsx
