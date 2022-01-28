@@ -25,7 +25,7 @@ the frontend; PostreSQL and Ruby on rails for the backend. Its primary purpose i
 
 
 ### Technicals
-&nbsp;&nbsp;&nbsp;&nbsp;**[Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)** - Information about how to use this application.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)** - Frontend examples about how this application was made.<br />
 &nbsp;&nbsp;&nbsp;&nbsp;**[Backend](https://github.com/mjlomeli/jcp/wiki/Routes)** - Information about the backend routes.<br />
 
 
