@@ -1,7 +1,3 @@
-This is a walkthrough of my project. I'll be posting here links to each portion of my project.
-Anything written between now and November 19th 2021 will be just a template example of a wiki template.
-Following template from: [BlueBird](https://github.com/appacademy/bluebird/wiki/mvp-list)
-
 # JCP &nbsp; [![VIEW SITE - AVAILABLE](https://img.shields.io/badge/VIEW_SITE-UP-2ea44f?style=for-the-badge&logo=heroku)](https://jcp-crafter.herokuapp.com/#/home)
 
 <h2>Introduction</h2>
