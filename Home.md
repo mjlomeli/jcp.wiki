@@ -23,9 +23,9 @@ the frontend; PostreSQL and Ruby on rails for the backend. Its primary purpose i
 [![GitHub issues](https://img.shields.io/github/issues/mjlomeli/jcp?style=for-the-badge)](https://github.com/mjlomeli/jcp/issues?q=is%3Aissue+is%3Aopen)
 
 
-### [Setup](https://github.com/mjlomeli/jcp/wiki/Setup)
-&nbsp;&nbsp;&nbsp;&nbsp;**[Getting Started](https://github.com/mjlomeli/jcp/wiki/Setup#getting-started)** - Information about how to use this application.<br />
-&nbsp;&nbsp;&nbsp;&nbsp;**[Examples](https://github.com/mjlomeli/jcp/wiki/Setup#examples)** - Walkthrough about how to replicate this yourself.<br />
+### Technicals
+&nbsp;&nbsp;&nbsp;&nbsp;**[Frontend](https://github.com/mjlomeli/jcp/wiki/Frontend)** - Information about how to use this application.<br />
+&nbsp;&nbsp;&nbsp;&nbsp;**[Backend](https://github.com/mjlomeli/jcp/wiki/Routes)** - Information about the backend routes.<br />
 
 
 ### [MVP](https://github.com/mjlomeli/jcp/wiki/MVP)
