@@ -15,6 +15,8 @@ locality while being conscientious of the event loop.
 * Tab contents pre-rendered
 * Current page products pre-render for product page
 
+The following image highlights indexing and fetches made after all components have been rendered:
+
 <img src="./images/indexing.png" alt="indexing">
 
 ## Search Bar
@@ -73,23 +75,23 @@ In this example, it creates a 5xn checkered board product listing.
 <img src="./images/selection_circular.png" alt="login.gif"/><br />
 
 ### SelectionsFull
-This produces a large bordered thumbnail to create a listing only including the image and price.
-In this example, it creates a 5xn checkered board product listing along with the first
-product being the main showcased.
-
-```jsx
-<SelectionsFull productIds={[1,2,3,4,5,6,7,8,9]} numCols={5}/>
-```
-
-<img src="./images/selection_full.png" alt="login.gif"/><br />
-
-### SelectionsLarge
 This produces the largest thumbnail available to create a listing, which
 includes the price, rating, and title of the product.
 In this example, it creates a 5xn checkered board product listing.
 
 ```jsx
-<SelectionsLarge productIds={[1,2,3,4,5,6,7,8,9,10]} numCols={5}/>
+<SelectionsFull productIds={[1,2,3,4,5]} numCols={5}/>
+```
+
+<img src="./images/selection_full.png" alt="login.gif"/><br />
+
+### SelectionsLarge
+This produces a large bordered thumbnail to create a listing only including the image and price.
+In this example, it creates a 5xn checkered board product listing along with the first
+product being the main showcased.
+
+```jsx
+<SelectionsLarge productIds={[1,2,3,4,5,6]} numCols={5}/>
 ```
 
 <img src="./images/selection_large.png" alt="login.gif"/><br />
@@ -99,7 +101,7 @@ This produces a medium thumbnail to create a listing only including the image.
 In this example, it creates a 5xn checkered board product listing.
 
 ```jsx
-<SelectionsMedium productIds={[1,2,3]} numCols={5}/>
+<SelectionsMedium productIds={[1,2,3,4,5,6,7,8,9]} numCols={5}/>
 ```
 
 <img src="./images/selection_medium.png" alt="login.gif"/><br />
@@ -109,7 +111,7 @@ This produces a small thumbnail to create a listing only including the image.
 In this example, it creates a 5xn checkered board product listing.
 
 ```jsx
-<SelectionsSmall productIds={[1,2,3]} numCols={5}/>
+<SelectionsSmall productIds={[1,2,3,4,5,6]} numCols={6}/>
 ```
 
 <img src="./images/selection_small.png" alt="login.gif"/><br />
@@ -120,6 +122,8 @@ This produces a medium square-like thumbnail to create a listing only including 
 In this example, it creates a 5xn checkered board product listing.
 
 ```jsx
-<SelectionsThumbnails productIds={[1,2,3]} numCols={5}/>
+<SelectionsThumbnails productIds={[1,2,3,4,5,6,7,8,9,10]} numCols={5}/>
 ```
+
+<img src="./images/selection_thumbnails.png" alt="login.gif"/><br />
 
