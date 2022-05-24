@@ -6,6 +6,7 @@ and even some easter eggs about the creator and influencers. Everything about th
 
 
 <br />
+<br />
 
 <img src="./images/walkthrough.gif" alt="walkthrough.gif"/>
 
